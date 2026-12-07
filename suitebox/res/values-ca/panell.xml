@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="pn_bright">Brillantor</string>
+  <string name="pn_notif">Notificacions</string>
+  <string name="pn_allow">Permet les notificacions</string>
+  <string name="pn_none">Cap notificació</string>
+  <string name="pn_clear">Esborra</string>
+  <string name="kb_theme">Tema del teclat</string>
+  <string name="ga_edit">Edita</string>
+  <string name="ga_noedit">No hi ha cap editor de fotos. S\'obre la botiga…</string>
+  <string name="ga_perm">Permet l\'accés a les fotos</string>
+  <string name="kb_layout">Disposició del teclat</string>
+  <string name="kb_regular">Regular</string>
+  <string name="kb_ortho">Ortolineal</string>
+  <string name="pn_data">Dades mòbils</string>
+  <string name="pn_airplane">Mode avió</string>
+  <string name="pn_location">Ubicació</string>
+  <string name="pn_hotspot">Punt d\'accés</string>
+  <string name="pn_dnd">No molestar</string>
+  <string name="pn_saver">Estalvi de bateria</string>
+  <string name="pn_torch">Llanterna</string>
+  <string name="pn_rotate">Gir automàtic</string>
+  <string name="pn_volume">Volum</string>
+  <string name="pn_all">Tots els ajustos</string>
+</resources>

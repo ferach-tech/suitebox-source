@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="sr_search">Buscar</string>
+  <string name="sr_labels">Texto en los iconos</string>
+  <string name="sr_yes">Sí</string>
+  <string name="sr_no">No</string>
+  <string name="sr_theme">Tema de los iconos</string>
+  <string name="sr_light">Claro</string>
+  <string name="sr_dark">Oscuro</string>
+  <string name="sr_add">Añadir al escritorio</string>
+  <string name="sr_full">Este espacio está lleno</string>
+</resources>

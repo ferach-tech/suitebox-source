@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="options">Options</string>
+  <string name="back">Back</string>
+  <string name="language">Language</string>
+  <string name="phone_language">Phone language</string>
+  <string name="feeds">Feeds</string>
+  <string name="all">All</string>
+  <string name="loading">Loading… %d</string>
+  <string name="no_response">no response</string>
+  <string name="failed">Feeds not responding: %d</string>
+  <string name="no_articles">No articles.</string>
+  <string name="no_app">No app can open this</string>
+  <string name="no_text">No text: open it on the web.</string>
+  <string name="add_feed">Add a feed</string>
+  <string name="add">Add</string>
+  <string name="https_only">The address must start with https://</string>
+  <string name="already">Already added</string>
+  <string name="testing">Testing the feed…</string>
+  <string name="cannot_read">Could not read: %s</string>
+  <string name="remove_feed">Remove feed</string>
+  <string name="remove">Remove</string>
+  <string name="load_error">Could not read the feeds</string>
+  <string name="save_error">Could not save</string>
+  <string name="snake">Snake</string>
+  <string name="mines">Mines</string>
+  <string name="robots">Robots</string>
+  <string name="wood">Wood</string>
+  <string name="best">best %d</string>
+  <string name="score">Score %d</string>
+  <string name="game_over">Game over.</string>
+  <string name="mines_left">Mines: %d</string>
+  <string name="won">You won!</string>
+  <string name="level">Level %d</string>
+  <string name="pieces">Pieces: %1$d / %2$d</string>
+  <string name="all_fit">All 12 pieces fit!</string>
+  <string name="help_snake">Swipe to turn.</string>
+  <string name="help_mines">Tap to open; press and hold to flag.</string>
+  <string name="help_robots">Tap where you want to go, or on yourself to wait. Make the robots crash.</string>
+  <string name="help_wood">Drag onto the board.</string>
+  <string name="jump">Random jump</string>
+  <string name="turn">Rotate</string>
+  <string name="flip">Flip</string>
+</resources>

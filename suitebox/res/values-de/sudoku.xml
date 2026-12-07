@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="sudoku">Sudoku</string>
+  <string name="su_left">Noch offen: %d</string>
+  <string name="help_sudoku">Tippe auf ein Feld, dann auf eine Zahl.</string>
+</resources>

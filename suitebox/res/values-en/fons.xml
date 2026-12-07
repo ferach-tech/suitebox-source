@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="wp_title">Wallpapers</string>
+  <string name="wp_set">Set as wallpaper</string>
+  <string name="wp_done">Wallpaper set</string>
+  <string name="wp_fail">Could not set the wallpaper</string>
+  <string name="wp_colors">Colours</string>
+</resources>

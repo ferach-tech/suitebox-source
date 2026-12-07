@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="faq">
+    <item>Wat is Suitebox?</item>
+    <item>Kleine hulpmiddelen in zwart-witte vensters, in de stijl van retrocomputers.</item>
+    <item>Hoe navigeer ik?</item>
+    <item>Tik op een item in de lijst. Tik in elk venster op de titel om naar een ander te springen. × sluit het venster; de pijl ernaast minimaliseert het (max. 4).</item>
+    <item>Notities</item>
+    <item>Een eenvoudige teksteditor: Nieuw, Openen en Opslaan. Notities blijven binnen Suitebox.</item>
+    <item>Documenten</item>
+    <item>De mappen met notities, tekeningen, foto’s en video’s. Houd een item ingedrukt om te selecteren, hernoemen of verwijderen. Verwijderde items gaan naar de prullenbak.</item>
+    <item>Camera en galerij</item>
+    <item>Een camera met weinig pixels: 1 bit, 8 bit of stippen. Foto’s en korte video’s zonder geluid blijven in Suitebox en staan in de galerij. Tik op het beeld om te zoomen.</item>
+    <item>Kalender en afspraken</item>
+    <item>Afspraken voer je met de hand in, met herinneringen 1, 2 of 3 uur vooraf. Er wordt geen agenda of account van de telefoon gebruikt.</item>
+    <item>Gramola</item>
+    <item>Een speler voor RSS-podcasts in twee lijsten (praat en muziek), met eigen afspeellijsten.</item>
+    <item>Teletip</item>
+    <item>Een feedlezer. + voegt een feed toe via het adres. N markeert ongelezen. Houd een feed ingedrukt om te verwijderen.</item>
+    <item>Spellen</item>
+    <item>Slang, Mijnen, Sudoku, een houten puzzel, schaken, dammen en go.</item>
+    <item>Opties</item>
+    <item>Onderaan de hoofdlijst: taal, lijst of pictogrammen, en achtergronden.</item>
+    <item>Rechten en je gegevens</item>
+    <item>Camera: alleen voor de camera. Meldingen: herinneringen. Internet: feeds en podcasts. Suitebox stuurt je gegevens nergens heen.</item>
+  </string-array>
+  <string-array name="faq_claus">
+    <item>app, vensters</item>
+    <item>lijst, sluiten</item>
+    <item>tekst, opslaan</item>
+    <item>bestanden, mappen, prullenbak</item>
+    <item>foto, video</item>
+    <item>maand, herinneringen</item>
+    <item>audio, podcast</item>
+    <item>feeds, nieuws, rss</item>
+    <item>spellen, schaken</item>
+    <item>taal, pictogrammen</item>
+    <item>privacy, internet</item>
+  </string-array>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="chess">Chess</string>
+  <string name="checkers">Checkers</string>
+  <string name="games">Games</string>
+  <string name="your_turn">Your turn</string>
+  <string name="phone_passes">The phone passes</string>
+  <string name="pass">Pass</string>
+  <string name="draw">Draw</string>
+  <string name="you_win">You win!</string>
+  <string name="phone_wins">The phone wins</string>
+  <string name="you_win_by">You win by %d</string>
+  <string name="phone_wins_by">The phone wins by %d</string>
+  <string name="check">Check!</string>
+  <string name="checkmate">Checkmate</string>
+  <string name="checkmate_win">Checkmate: you win!</string>
+  <string name="help_chess">Tap a piece, then a square.</string>
+  <string name="help_checkers">Tap a piece, then where it ends. Capturing is compulsory.</string>
+  <string name="help_go">Capture dead stones before passing. Two passes in a row end the game.</string>
+  <string name="kb_name">Keyboard</string>
+  <string name="ga_title">Gallery</string>
+  <string name="ga_camera">Camera</string>
+  <string name="ga_empty">No photos</string>
+  <string name="photo">Photo</string>
+  <string name="credits">Credits</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="options">Opcions</string>
+  <string name="back">Enrere</string>
+  <string name="language">Idioma</string>
+  <string name="phone_language">Idioma del telèfon</string>
+  <string name="feeds">Feeds</string>
+  <string name="all">Tot</string>
+  <string name="loading">Carregant… %d</string>
+  <string name="no_response">no respon</string>
+  <string name="failed">Feeds que no responen: %d</string>
+  <string name="no_articles">Cap article.</string>
+  <string name="no_app">Cap app pot obrir-ho</string>
+  <string name="no_text">Sense text: obre\'l al web.</string>
+  <string name="add_feed">Afegeix un feed</string>
+  <string name="add">Afegeix</string>
+  <string name="https_only">L\'adreça ha de començar per https://</string>
+  <string name="already">Ja hi és</string>
+  <string name="testing">Provant el feed…</string>
+  <string name="cannot_read">No s\'ha pogut llegir: %s</string>
+  <string name="remove_feed">Treu el feed</string>
+  <string name="remove">Treu</string>
+  <string name="load_error">No s\'han pogut llegir els feeds</string>
+  <string name="save_error">No s\'ha pogut desar</string>
+  <string name="snake">Serp</string>
+  <string name="mines">Mines</string>
+  <string name="robots">Robots</string>
+  <string name="wood">Fusta</string>
+  <string name="best">rècord %d</string>
+  <string name="score">Punts %d</string>
+  <string name="game_over">S\'ha acabat.</string>
+  <string name="mines_left">Mines: %d</string>
+  <string name="won">Has guanyat!</string>
+  <string name="level">Nivell %d</string>
+  <string name="pieces">Peces: %1$d / %2$d</string>
+  <string name="all_fit">Has encaixat les 12!</string>
+  <string name="help_snake">Llisca el dit per girar.</string>
+  <string name="help_mines">Toca per obrir; mantén premut per marcar.</string>
+  <string name="help_robots">Toca cap on vols anar, o a sobre teu per esperar. Fes xocar els robots.</string>
+  <string name="help_wood">Arrossega al tauler.</string>
+  <string name="jump">Salta a l\'atzar</string>
+  <string name="turn">Gira</string>
+  <string name="flip">Volteja</string>
+</resources>

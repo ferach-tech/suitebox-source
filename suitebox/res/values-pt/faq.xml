@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="faq">
+    <item>O que é o Suitebox?</item>
+    <item>Pequenas ferramentas em janelas a preto e branco, ao estilo dos computadores antigos.</item>
+    <item>Como me movo?</item>
+    <item>Toque num item da lista. Em qualquer janela, toque no título para saltar para outra. × fecha a janela; a seta ao lado minimiza-a (até 4).</item>
+    <item>Notas</item>
+    <item>Um editor de texto simples: Novo, Abrir e Guardar. As notas ficam dentro do Suitebox.</item>
+    <item>Documentos</item>
+    <item>As pastas com notas, desenhos, fotos e vídeos. Mantenha um item premido para o selecionar, mudar o nome ou remover. O que remove vai para o lixo.</item>
+    <item>Câmara e galeria</item>
+    <item>Uma câmara de poucos píxeis: 1 bit, 8 bits ou pontos. As fotos e vídeos curtos sem som ficam no Suitebox e aparecem na galeria. Toque na imagem para ampliar.</item>
+    <item>Calendário e marcações</item>
+    <item>As marcações escrevem-se à mão, com lembretes 1, 2 ou 3 horas antes. Não se usa nenhum calendário nem conta do telefone.</item>
+    <item>Gramola</item>
+    <item>Um leitor de podcasts por RSS, em duas listas (falados e música), com playlists próprias.</item>
+    <item>Teletip</item>
+    <item>Um leitor de feeds. + adiciona um feed pelo endereço. N marca o que não leu. Mantenha um feed premido para o remover.</item>
+    <item>Jogos</item>
+    <item>Cobra, Minas, Sudoku, um puzzle de madeira, xadrez, damas e go.</item>
+    <item>Opções</item>
+    <item>No fim da lista principal: idioma, lista ou ícones, e fundos de ecrã.</item>
+    <item>Permissões e dados</item>
+    <item>Câmara: só para a câmara. Notificações: lembretes. Internet: feeds e podcasts. O Suitebox não envia os seus dados para lado nenhum.</item>
+  </string-array>
+  <string-array name="faq_claus">
+    <item>app, janelas</item>
+    <item>lista, fechar</item>
+    <item>texto, guardar</item>
+    <item>ficheiros, pastas, lixo</item>
+    <item>foto, vídeo</item>
+    <item>mês, lembretes</item>
+    <item>áudio, podcast</item>
+    <item>feeds, notícias, rss</item>
+    <item>jogos, xadrez</item>
+    <item>idioma, ícones</item>
+    <item>privacidade, internet</item>
+  </string-array>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="chess">Scacchi</string>
+  <string name="checkers">Dama</string>
+  <string name="games">Giochi</string>
+  <string name="your_turn">Tocca a te</string>
+  <string name="phone_passes">Il telefono passa</string>
+  <string name="pass">Passa</string>
+  <string name="draw">Patta</string>
+  <string name="you_win">Vinci!</string>
+  <string name="phone_wins">Vince il telefono</string>
+  <string name="you_win_by">Vinci di %d</string>
+  <string name="phone_wins_by">Il telefono vince di %d</string>
+  <string name="check">Scacco!</string>
+  <string name="checkmate">Scacco matto</string>
+  <string name="checkmate_win">Scacco matto: vinci!</string>
+  <string name="help_chess">Tocca un pezzo e poi una casella.</string>
+  <string name="help_checkers">Tocca una pedina e poi l’arrivo. La presa è obbligatoria.</string>
+  <string name="help_go">Cattura le pietre morte prima di passare. Due passi di fila chiudono la partita.</string>
+  <string name="kb_name">Tastiera</string>
+  <string name="ga_title">Galleria</string>
+  <string name="ga_camera">Fotocamera</string>
+  <string name="ga_empty">Nessuna foto</string>
+  <string name="photo">Foto</string>
+  <string name="credits">Riconoscimenti</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="chess">Échecs</string>
+  <string name="checkers">Dames</string>
+  <string name="games">Jeux</string>
+  <string name="your_turn">À vous de jouer</string>
+  <string name="phone_passes">Le téléphone passe</string>
+  <string name="pass">Passer</string>
+  <string name="draw">Nulle</string>
+  <string name="you_win">Vous gagnez !</string>
+  <string name="phone_wins">Le téléphone gagne</string>
+  <string name="you_win_by">Vous gagnez de %d</string>
+  <string name="phone_wins_by">Le téléphone gagne de %d</string>
+  <string name="check">Échec !</string>
+  <string name="checkmate">Échec et mat</string>
+  <string name="checkmate_win">Échec et mat : vous gagnez !</string>
+  <string name="help_chess">Touchez une pièce, puis une case.</string>
+  <string name="help_checkers">Touchez un pion, puis la case d’arrivée. La prise est obligatoire.</string>
+  <string name="help_go">Capturez les pierres mortes avant de passer. Deux passes de suite terminent la partie.</string>
+  <string name="kb_name">Clavier</string>
+  <string name="ga_title">Galerie</string>
+  <string name="ga_camera">Appareil photo</string>
+  <string name="ga_empty">Aucune photo</string>
+  <string name="photo">Photo</string>
+  <string name="credits">Crédits</string>
+</resources>

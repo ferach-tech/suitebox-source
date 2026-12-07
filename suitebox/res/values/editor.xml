@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="ed_new">New</string>
+  <string name="ed_open">Open</string>
+  <string name="ed_save">Save</string>
+  <string name="ed_untitled">Untitled</string>
+  <string name="ed_unsaved">There are unsaved changes.</string>
+  <string name="ed_discard">Discard changes</string>
+  <string name="ed_saved">Saved</string>
+  <string name="ed_cannot_open">Cannot open: it is not text or it is too big.</string>
+  <string name="ed_cannot_save">Could not save</string>
+  <string name="ed_send">Send</string>
+  <string name="ed_pin">Pin</string>
+  <string name="ed_draw">Drawing</string>
+  <string name="ed_camera">Camera</string>
+  <string name="ed_calc">Calculator</string>
+  <string name="ed_trash">Trash</string>
+  <string name="ed_max">Maximum 4 apps</string>
+  <string name="ed_select">Select</string>
+  <string name="ed_rename">Rename</string>
+  <string name="ed_keep">This folder cannot be deleted.</string>
+  <string name="ed_norename">This folder cannot be renamed.</string>
+  <string name="ed_title">Notes</string>
+  <string name="ed_access">To see the phone folders, Suitebox needs access to all files.</string>
+</resources>

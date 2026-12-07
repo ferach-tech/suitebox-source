@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="options">Options</string>
+  <string name="back">Retour</string>
+  <string name="language">Langue</string>
+  <string name="phone_language">Langue du téléphone</string>
+  <string name="feeds">Flux</string>
+  <string name="all">Tout</string>
+  <string name="loading">Chargement… %d</string>
+  <string name="no_response">pas de réponse</string>
+  <string name="failed">Flux sans réponse : %d</string>
+  <string name="no_articles">Aucun article.</string>
+  <string name="no_app">Aucune appli ne peut l\'ouvrir</string>
+  <string name="no_text">Pas de texte : ouvrez-le sur le web.</string>
+  <string name="add_feed">Ajouter un flux</string>
+  <string name="add">Ajouter</string>
+  <string name="https_only">L\'adresse doit commencer par https://</string>
+  <string name="already">Déjà ajouté</string>
+  <string name="testing">Test du flux…</string>
+  <string name="cannot_read">Lecture impossible : %s</string>
+  <string name="remove_feed">Retirer le flux</string>
+  <string name="remove">Retirer</string>
+  <string name="load_error">Impossible de lire les flux</string>
+  <string name="save_error">Impossible d\'enregistrer</string>
+  <string name="snake">Serpent</string>
+  <string name="mines">Mines</string>
+  <string name="robots">Robots</string>
+  <string name="wood">Bois</string>
+  <string name="best">record %d</string>
+  <string name="score">Score %d</string>
+  <string name="game_over">Partie terminée.</string>
+  <string name="mines_left">Mines : %d</string>
+  <string name="won">Vous avez gagné !</string>
+  <string name="level">Niveau %d</string>
+  <string name="pieces">Pièces : %1$d / %2$d</string>
+  <string name="all_fit">Les 12 pièces sont placées !</string>
+  <string name="help_snake">Glissez le doigt pour tourner.</string>
+  <string name="help_mines">Touchez pour ouvrir ; appui long pour marquer.</string>
+  <string name="help_robots">Touchez là où vous voulez aller, ou sur vous pour attendre. Faites se percuter les robots.</string>
+  <string name="help_wood">Glissez sur le plateau.</string>
+  <string name="jump">Saut au hasard</string>
+  <string name="turn">Pivoter</string>
+  <string name="flip">Retourner</string>
+</resources>

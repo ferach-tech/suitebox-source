@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="wp_title">Hintergrundbilder</string>
+  <string name="wp_set">Als Hintergrund setzen</string>
+  <string name="wp_done">Hintergrund gesetzt</string>
+  <string name="wp_fail">Hintergrund konnte nicht gesetzt werden</string>
+  <string name="wp_colors">Farben</string>
+</resources>

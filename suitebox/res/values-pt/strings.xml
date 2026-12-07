@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="options">Opções</string>
+  <string name="back">Voltar</string>
+  <string name="language">Idioma</string>
+  <string name="phone_language">Idioma do telefone</string>
+  <string name="feeds">Feeds</string>
+  <string name="all">Tudo</string>
+  <string name="loading">A carregar… %d</string>
+  <string name="no_response">sem resposta</string>
+  <string name="failed">Feeds sem resposta: %d</string>
+  <string name="no_articles">Nenhum artigo.</string>
+  <string name="no_app">Nenhuma app consegue abrir isto</string>
+  <string name="no_text">Sem texto: abra-o na web.</string>
+  <string name="add_feed">Adicionar um feed</string>
+  <string name="add">Adicionar</string>
+  <string name="https_only">O endereço tem de começar por https://</string>
+  <string name="already">Já foi adicionado</string>
+  <string name="testing">A testar o feed…</string>
+  <string name="cannot_read">Não foi possível ler: %s</string>
+  <string name="remove_feed">Remover o feed</string>
+  <string name="remove">Remover</string>
+  <string name="load_error">Não foi possível ler os feeds</string>
+  <string name="save_error">Não foi possível guardar</string>
+  <string name="snake">Cobra</string>
+  <string name="mines">Minas</string>
+  <string name="robots">Robôs</string>
+  <string name="wood">Madeira</string>
+  <string name="best">recorde %d</string>
+  <string name="score">Pontos %d</string>
+  <string name="game_over">Fim do jogo.</string>
+  <string name="mines_left">Minas: %d</string>
+  <string name="won">Ganhou!</string>
+  <string name="level">Nível %d</string>
+  <string name="pieces">Peças: %1$d / %2$d</string>
+  <string name="all_fit">Encaixou as 12 peças!</string>
+  <string name="help_snake">Deslize o dedo para virar.</string>
+  <string name="help_mines">Toque para abrir; mantenha premido para marcar.</string>
+  <string name="help_robots">Toque para onde quer ir, ou em si para esperar. Faça os robôs chocar.</string>
+  <string name="help_wood">Arraste para o tabuleiro.</string>
+  <string name="jump">Salto ao acaso</string>
+  <string name="turn">Rodar</string>
+  <string name="flip">Virar</string>
+</resources>

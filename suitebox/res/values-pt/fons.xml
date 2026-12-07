@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="wp_title">Fundos de ecrã</string>
+  <string name="wp_set">Definir como fundo</string>
+  <string name="wp_done">Fundo definido</string>
+  <string name="wp_fail">Não foi possível definir o fundo</string>
+  <string name="wp_colors">Cores</string>
+</resources>

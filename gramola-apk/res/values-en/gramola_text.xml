@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="g_talk">Talk podcasts</string>
+  <string name="g_music">Music podcasts</string>
+  <string name="g_pick">Pick something from the list</string>
+  <string name="g_loading">Loading…</string>
+  <string name="g_add_to">Add to playlist (%d)</string>
+  <string name="g_new_list">New playlist</string>
+  <string name="g_delete">Delete</string>
+  <string name="g_empty_list">Empty: press and hold an audio to add it</string>
+  <string name="g_no_lists">No playlists</string>
+  <string name="g_name">Name</string>
+  <string name="g_create">Create</string>
+  <string name="g_add_to_title">Add to</string>
+  <string name="g_added">Added to %s</string>
+  <string name="g_no_audio">This RSS has no audio episodes</string>
+  <string name="g_cannot_read">Could not read: %s</string>
+  <string name="g_latest">Latest</string>
+  <string name="g_followed">in a row</string>
+  <string name="g_silent">Podcasts not responding: %d</string>
+  <string name="g_to_talk">Move to talk podcasts</string>
+  <string name="g_to_music">Move to music podcasts</string>
+  <string name="g_add">Add</string>
+  <string name="g_rss_address">RSS address</string>
+  <string name="g_https">It must start with https://</string>
+  <string name="g_audio">Audio</string>
+  <string name="g_playback">Playback</string>
+  <string name="g_cannot_play">Cannot play</string>
+  <string name="g_stop">Stop</string>
+  <string name="g_close">Close</string>
+  <string name="g_l1">Slow mornings</string>
+  <string name="g_l2">On the road</string>
+  <string name="g_l3">For work</string>
+  <string name="g_l4">Rain and coffee</string>
+  <string name="g_l5">Summer night</string>
+  <string name="g_l6">Sunday</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="import_file">Importar de un archivo de texto</string>
+  <string name="imported">Feeds añadidos: %d</string>
+</resources>

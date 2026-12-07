@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="vw_view">View</string>
+  <string name="vw_list">List</string>
+  <string name="vw_icons">Icons</string>
+</resources>

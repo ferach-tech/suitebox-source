@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="faq">
+    <item>Qu’est-ce que Suitebox ?</item>
+    <item>De petits outils dans des fenêtres noir et blanc, à la manière des ordinateurs rétro.</item>
+    <item>Comment se déplacer ?</item>
+    <item>Touchez un élément de la liste. Dans chaque fenêtre, touchez le titre pour passer à une autre. × ferme la fenêtre ; la flèche à côté la réduit (4 maximum).</item>
+    <item>Notes</item>
+    <item>Un éditeur de texte simple : Nouveau, Ouvrir et Enregistrer. Les notes restent dans Suitebox.</item>
+    <item>Documents</item>
+    <item>Les dossiers des notes, dessins, photos et vidéos. Appui long pour sélectionner, renommer ou retirer. Ce qui est retiré va à la corbeille.</item>
+    <item>Appareil photo et galerie</item>
+    <item>Un appareil à peu de pixels : 1 bit, 8 bits ou points. Les photos et courtes vidéos sans son restent dans Suitebox et apparaissent dans la galerie. Touchez l’image pour zoomer.</item>
+    <item>Calendrier et rendez-vous</item>
+    <item>Les rendez-vous se saisissent à la main, avec rappels 1, 2 ou 3 heures avant. Aucun calendrier ni compte du téléphone n’est utilisé.</item>
+    <item>Gramola</item>
+    <item>Un lecteur de podcasts par RSS, en deux listes (parlés et musicaux), avec vos playlists.</item>
+    <item>Teletip</item>
+    <item>Un lecteur de flux. + ajoute un flux par son adresse. N signale les non lus. Appui long sur un flux pour le retirer.</item>
+    <item>Jeux</item>
+    <item>Serpent, Mines, Sudoku, un puzzle en bois, échecs, dames et go.</item>
+    <item>Options</item>
+    <item>En bas de la liste principale : langue, liste ou icônes, et fonds d’écran.</item>
+    <item>Autorisations et données</item>
+    <item>Appareil photo : seulement pour les photos. Notifications : rappels. Internet : flux et podcasts. Suitebox n’envoie vos données nulle part.</item>
+  </string-array>
+  <string-array name="faq_claus">
+    <item>appli, fenêtres</item>
+    <item>liste, fermer</item>
+    <item>texte, enregistrer</item>
+    <item>fichiers, dossiers, corbeille</item>
+    <item>photo, vidéo</item>
+    <item>mois, rappels</item>
+    <item>audio, podcast</item>
+    <item>flux, actualités, rss</item>
+    <item>jeux, échecs</item>
+    <item>langue, icônes</item>
+    <item>vie privée, internet</item>
+  </string-array>
+</resources>

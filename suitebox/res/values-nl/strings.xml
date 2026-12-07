@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="options">Opties</string>
+  <string name="back">Terug</string>
+  <string name="language">Taal</string>
+  <string name="phone_language">Taal van de telefoon</string>
+  <string name="feeds">Feeds</string>
+  <string name="all">Alles</string>
+  <string name="loading">Laden… %d</string>
+  <string name="no_response">geen reactie</string>
+  <string name="failed">Feeds zonder reactie: %d</string>
+  <string name="no_articles">Geen artikelen.</string>
+  <string name="no_app">Geen app kan dit openen</string>
+  <string name="no_text">Geen tekst: open het op het web.</string>
+  <string name="add_feed">Feed toevoegen</string>
+  <string name="add">Toevoegen</string>
+  <string name="https_only">Het adres moet beginnen met https://</string>
+  <string name="already">Al toegevoegd</string>
+  <string name="testing">Feed testen…</string>
+  <string name="cannot_read">Kon niet lezen: %s</string>
+  <string name="remove_feed">Feed verwijderen</string>
+  <string name="remove">Verwijder</string>
+  <string name="load_error">Kon de feeds niet lezen</string>
+  <string name="save_error">Kon niet opslaan</string>
+  <string name="snake">Slang</string>
+  <string name="mines">Mijnen</string>
+  <string name="robots">Robots</string>
+  <string name="wood">Hout</string>
+  <string name="best">record %d</string>
+  <string name="score">Punten %d</string>
+  <string name="game_over">Spel voorbij.</string>
+  <string name="mines_left">Mijnen: %d</string>
+  <string name="won">Gewonnen!</string>
+  <string name="level">Niveau %d</string>
+  <string name="pieces">Stukken: %1$d / %2$d</string>
+  <string name="all_fit">Alle 12 stukken passen!</string>
+  <string name="help_snake">Veeg om te draaien.</string>
+  <string name="help_mines">Tik om te openen; houd ingedrukt om te markeren.</string>
+  <string name="help_robots">Tik waar je heen wilt, of op jezelf om te wachten. Laat de robots botsen.</string>
+  <string name="help_wood">Sleep naar het bord.</string>
+  <string name="jump">Willekeurige sprong</string>
+  <string name="turn">Draai</string>
+  <string name="flip">Spiegel</string>
+</resources>

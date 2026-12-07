@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="ed_new">Nieuw</string>
+  <string name="ed_open">Openen</string>
+  <string name="ed_save">Opslaan</string>
+  <string name="ed_untitled">Naamloos</string>
+  <string name="ed_unsaved">Er zijn niet-opgeslagen wijzigingen.</string>
+  <string name="ed_discard">Wijzigingen verwerpen</string>
+  <string name="ed_saved">Opgeslagen</string>
+  <string name="ed_cannot_open">Kan niet openen: geen tekst of te groot.</string>
+  <string name="ed_cannot_save">Opslaan mislukt</string>
+  <string name="ed_send">Verzenden</string>
+  <string name="ed_pin">Vastzetten</string>
+  <string name="ed_draw">Tekening</string>
+  <string name="ed_camera">Camera</string>
+  <string name="ed_calc">Rekenmachine</string>
+  <string name="ed_trash">Prullenbak</string>
+  <string name="ed_max">Maximaal 4 apps</string>
+  <string name="ed_select">Selecteren</string>
+  <string name="ed_rename">Hernoemen</string>
+  <string name="ed_keep">Deze map kan niet worden verwijderd.</string>
+  <string name="ed_norename">Deze map kan niet worden hernoemd.</string>
+  <string name="ed_title">Notities</string>
+  <string name="ed_access">Om de mappen van de telefoon te zien, heeft Suitebox toegang tot alle bestanden nodig.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="sudoku">Sudoku</string>
+  <string name="su_left">Nog in te vullen: %d</string>
+  <string name="help_sudoku">Tik op een vakje en dan op een cijfer.</string>
+</resources>

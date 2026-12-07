@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="ed_new">Nouveau</string>
+  <string name="ed_open">Ouvrir</string>
+  <string name="ed_save">Enregistrer</string>
+  <string name="ed_untitled">Sans titre</string>
+  <string name="ed_unsaved">Des changements ne sont pas enregistrés.</string>
+  <string name="ed_discard">Abandonner les changements</string>
+  <string name="ed_saved">Enregistré</string>
+  <string name="ed_cannot_open">Impossible d’ouvrir : pas du texte ou trop grand.</string>
+  <string name="ed_cannot_save">Échec de l’enregistrement</string>
+  <string name="ed_send">Envoyer</string>
+  <string name="ed_pin">Épingler</string>
+  <string name="ed_draw">Dessin</string>
+  <string name="ed_camera">Appareil photo</string>
+  <string name="ed_calc">Calculatrice</string>
+  <string name="ed_trash">Corbeille</string>
+  <string name="ed_max">4 applis maximum</string>
+  <string name="ed_select">Sélectionner</string>
+  <string name="ed_rename">Renommer</string>
+  <string name="ed_keep">Ce dossier ne peut pas être supprimé.</string>
+  <string name="ed_norename">Ce dossier ne peut pas être renommé.</string>
+  <string name="ed_title">Notes</string>
+  <string name="ed_access">Pour voir les dossiers du téléphone, Suitebox doit accéder à tous les fichiers.</string>
+</resources>

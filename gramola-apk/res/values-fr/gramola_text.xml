@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="g_talk">Podcasts parlés</string>
+  <string name="g_music">Podcasts musicaux</string>
+  <string name="g_pick">Choisissez dans la liste</string>
+  <string name="g_loading">Chargement…</string>
+  <string name="g_add_to">Ajouter à la playlist (%d)</string>
+  <string name="g_new_list">Nouvelle playlist</string>
+  <string name="g_delete">Supprimer</string>
+  <string name="g_empty_list">Vide : appui long sur un audio pour l’ajouter</string>
+  <string name="g_no_lists">Aucune playlist</string>
+  <string name="g_name">Nom</string>
+  <string name="g_create">Créer</string>
+  <string name="g_add_to_title">Ajouter à</string>
+  <string name="g_added">Ajouté à %s</string>
+  <string name="g_no_audio">Ce RSS n’a aucun épisode audio</string>
+  <string name="g_cannot_read">Lecture impossible : %s</string>
+  <string name="g_latest">Nouveautés</string>
+  <string name="g_followed">à la suite</string>
+  <string name="g_silent">Podcasts sans réponse : %d</string>
+  <string name="g_to_talk">Passer en parlés</string>
+  <string name="g_to_music">Passer en musicaux</string>
+  <string name="g_add">Ajouter</string>
+  <string name="g_rss_address">Adresse du RSS</string>
+  <string name="g_https">Elle doit commencer par https://</string>
+  <string name="g_audio">Audio</string>
+  <string name="g_playback">Lecture</string>
+  <string name="g_cannot_play">Lecture impossible</string>
+  <string name="g_stop">Arrêter</string>
+  <string name="g_close">Fermer</string>
+  <string name="g_l1">Matins tranquilles</string>
+  <string name="g_l2">Sur la route</string>
+  <string name="g_l3">Pour travailler</string>
+  <string name="g_l4">Pluie et café</string>
+  <string name="g_l5">Nuit d’été</string>
+  <string name="g_l6">Dimanche</string>
+</resources>

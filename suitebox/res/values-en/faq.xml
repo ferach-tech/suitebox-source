@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="faq">
+    <item>What is Suitebox?</item>
+    <item>A set of small tools in black and white windows, in the style of retro computers.</item>
+    <item>How do I move around?</item>
+    <item>Tap an item in the list. In any window, tap its title to jump to another. × closes the window; the arrow next to it minimizes it (up to 4).</item>
+    <item>Notes</item>
+    <item>A simple text editor: New, Open and Save. Your notes stay inside Suitebox.</item>
+    <item>Documents</item>
+    <item>The folders with your notes, drawings, photos and videos. Hold an item to select, rename or remove it. Removed items go to the Trash.</item>
+    <item>Camera and Gallery</item>
+    <item>A camera of few pixels: 1 bit, 8 bit or dots. Photos and short silent videos stay inside Suitebox and appear in the Gallery. Tap the image to zoom.</item>
+    <item>Calendar and Appointments</item>
+    <item>Appointments are written by hand, with reminders 1, 2 or 3 hours before. No phone calendar or account is used.</item>
+    <item>Gramola</item>
+    <item>A player for podcasts by RSS, in two lists (talk and music), with your own playlists.</item>
+    <item>Teletip</item>
+    <item>A feed reader. + adds a feed by its address. N marks unread items. Hold a feed to remove it.</item>
+    <item>Games</item>
+    <item>Snake, Mines, Sudoku, a wooden puzzle, chess, checkers and go.</item>
+    <item>Options</item>
+    <item>At the bottom of the main list: language, list or icons, and wallpapers.</item>
+    <item>Permissions and your data</item>
+    <item>Camera: only for the camera app. Notifications: appointment reminders. Internet: feeds and podcasts. Suitebox does not send your data anywhere.</item>
+  </string-array>
+  <string-array name="faq_claus">
+    <item>app, windows, start</item>
+    <item>list, close, minimize</item>
+    <item>text, save, search</item>
+    <item>files, folders, trash</item>
+    <item>photo, video, zoom</item>
+    <item>month, events, reminders</item>
+    <item>audio, music, podcast</item>
+    <item>feeds, news, rss</item>
+    <item>games, chess, sudoku</item>
+    <item>language, icons, wallpaper</item>
+    <item>privacy, access, internet</item>
+  </string-array>
+</resources>

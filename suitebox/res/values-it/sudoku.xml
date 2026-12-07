@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="sudoku">Sudoku</string>
+  <string name="su_left">Da riempire: %d</string>
+  <string name="help_sudoku">Tocca una casella e poi un numero.</string>
+</resources>

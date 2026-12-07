@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="pn_bright">Brightness</string>
+  <string name="pn_notif">Notifications</string>
+  <string name="pn_allow">Allow notifications</string>
+  <string name="pn_none">No notifications</string>
+  <string name="pn_clear">Clear</string>
+  <string name="nav_desc">Covers the system navigation bar under the Suitebox keyboard.</string>
+  <string name="kb_theme">Keyboard theme</string>
+  <string name="ga_edit">Edit</string>
+  <string name="ga_noedit">No photo editor installed. Opening the store…</string>
+  <string name="ga_perm">Allow access to photos</string>
+  <string name="kb_layout">Keyboard layout</string>
+  <string name="kb_regular">Regular</string>
+  <string name="kb_ortho">Ortholinear</string>
+  <string name="pn_data">Mobile data</string>
+  <string name="pn_airplane">Airplane mode</string>
+  <string name="pn_location">Location</string>
+  <string name="pn_hotspot">Hotspot</string>
+  <string name="pn_dnd">Do not disturb</string>
+  <string name="pn_saver">Battery saver</string>
+  <string name="pn_torch">Flashlight</string>
+  <string name="pn_rotate">Auto-rotate</string>
+  <string name="pn_volume">Volume</string>
+  <string name="pn_all">All settings</string>
+  <string name="pn_title">Control</string>
+</resources>

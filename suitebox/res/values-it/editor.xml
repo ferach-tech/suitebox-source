@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="ed_new">Nuovo</string>
+  <string name="ed_open">Apri</string>
+  <string name="ed_save">Salva</string>
+  <string name="ed_untitled">Senza nome</string>
+  <string name="ed_unsaved">Ci sono modifiche non salvate.</string>
+  <string name="ed_discard">Annulla le modifiche</string>
+  <string name="ed_saved">Salvato</string>
+  <string name="ed_cannot_open">Impossibile aprire: non è testo o è troppo grande.</string>
+  <string name="ed_cannot_save">Salvataggio non riuscito</string>
+  <string name="ed_send">Invia</string>
+  <string name="ed_pin">Fissa</string>
+  <string name="ed_draw">Disegno</string>
+  <string name="ed_camera">Fotocamera</string>
+  <string name="ed_calc">Calcolatrice</string>
+  <string name="ed_trash">Cestino</string>
+  <string name="ed_max">Massimo 4 app</string>
+  <string name="ed_select">Seleziona</string>
+  <string name="ed_rename">Rinomina</string>
+  <string name="ed_keep">Questa cartella non si può eliminare.</string>
+  <string name="ed_norename">Questa cartella non si può rinominare.</string>
+  <string name="ed_title">Note</string>
+  <string name="ed_access">Per vedere le cartelle del telefono, Suitebox ha bisogno dell’accesso a tutti i file.</string>
+</resources>

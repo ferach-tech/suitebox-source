@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="g_talk">Praatpodcasts</string>
+  <string name="g_music">Muziekpodcasts</string>
+  <string name="g_pick">Kies uit de lijst</string>
+  <string name="g_loading">Laden…</string>
+  <string name="g_add_to">Aan afspeellijst (%d)</string>
+  <string name="g_new_list">Nieuwe afspeellijst</string>
+  <string name="g_delete">Verwijderen</string>
+  <string name="g_empty_list">Leeg: houd een audio ingedrukt om toe te voegen</string>
+  <string name="g_no_lists">Geen afspeellijsten</string>
+  <string name="g_name">Naam</string>
+  <string name="g_create">Maken</string>
+  <string name="g_add_to_title">Toevoegen aan</string>
+  <string name="g_added">Toegevoegd aan %s</string>
+  <string name="g_no_audio">Deze RSS heeft geen audio-afleveringen</string>
+  <string name="g_cannot_read">Kon niet lezen: %s</string>
+  <string name="g_latest">Nieuwste</string>
+  <string name="g_followed">na elkaar</string>
+  <string name="g_silent">Podcasts zonder reactie: %d</string>
+  <string name="g_to_talk">Naar praat verplaatsen</string>
+  <string name="g_to_music">Naar muziek verplaatsen</string>
+  <string name="g_add">Toevoegen</string>
+  <string name="g_rss_address">RSS-adres</string>
+  <string name="g_https">Moet beginnen met https://</string>
+  <string name="g_audio">Audio</string>
+  <string name="g_playback">Afspelen</string>
+  <string name="g_cannot_play">Kan niet afspelen</string>
+  <string name="g_stop">Stoppen</string>
+  <string name="g_close">Sluiten</string>
+  <string name="g_l1">Trage ochtenden</string>
+  <string name="g_l2">Onderweg</string>
+  <string name="g_l3">Om te werken</string>
+  <string name="g_l4">Regen en koffie</string>
+  <string name="g_l5">Zomernacht</string>
+  <string name="g_l6">Zondag</string>
+</resources>

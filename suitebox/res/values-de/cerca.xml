@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="sr_search">Suchen</string>
+  <string name="sr_labels">Text unter Symbolen</string>
+  <string name="sr_yes">Ja</string>
+  <string name="sr_no">Nein</string>
+  <string name="sr_theme">Symboldesign</string>
+  <string name="sr_light">Hell</string>
+  <string name="sr_dark">Dunkel</string>
+  <string name="sr_add">Zum Desktop hinzufügen</string>
+  <string name="sr_full">Dieser Bereich ist voll</string>
+</resources>

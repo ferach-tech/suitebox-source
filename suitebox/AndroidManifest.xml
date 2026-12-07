@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.retrosuite" android:versionCode="58" android:versionName="3.0">
+  <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36"/>
+  <uses-permission android:name="android.permission.SET_WALLPAPER" />
+    <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.CAMERA"/>
+  <uses-feature android:name="android.hardware.camera" android:required="false"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+  <!-- Gramola -->
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+  <uses-permission android:name="android.permission.WAKE_LOCK"/>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <queries><intent><action android:name="org.macwindow.SUITE"/></intent><intent><action android:name="org.macwindow.SUITE_HOME"/></intent></queries>
+  <application android:name=".Suite" android:enableOnBackInvokedCallback="false" android:label="Suitebox" android:icon="@mipmap/icon" android:theme="@style/Tema" android:allowBackup="false" android:usesCleartextTraffic="true">
+    <activity android:name=".MainActivity" android:exported="true" android:theme="@style/Finestra" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+      <intent-filter><action android:name="org.macwindow.SUITE_HOME"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Teletip" android:label="Teletip" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Recreatius" android:label="@string/games" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:screenOrientation="unspecified" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Almanac" android:label="@string/al_appts" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Calendari" android:label="@string/al_calendar" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Editor" android:label="@string/ed_title" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Faq" android:label="FAQ" android:windowSoftInputMode="adjustResize|stateHidden" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Documents" android:label="Documents" android:windowSoftInputMode="adjustResize" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Galeria" android:label="@string/ga_title" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Finestreta" android:exported="false" android:theme="@style/Finestra" android:excludeFromRecents="true" android:taskAffinity="org.retrosuite.avis" android:launchMode="singleTask" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize"/>
+    <receiver android:name=".AvisCita" android:exported="false">
+      <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+    </receiver>
+
+    <!-- Gramola -->
+    <activity android:name="eu.ferach.gramola.MainActivity" android:label="Gramola" android:exported="true" android:theme="@style/TemaGramola" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+      <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="audio/*"/></intent-filter>
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <receiver android:name="eu.ferach.gramola.Square" android:label="Gramola" android:exported="true">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/quadrat"/>
+    </receiver>
+    <service android:name="eu.ferach.gramola.PlayerService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
+    <activity android:name=".Pinta" android:label="@string/ed_draw" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:screenOrientation="portrait">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Camera" android:label="@string/ed_camera" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:screenOrientation="portrait">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Calc" android:label="@string/ed_calc" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:screenOrientation="portrait">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <activity android:name=".Paperera" android:label="@string/ed_trash" android:exported="false" android:theme="@style/Finestra" android:launchMode="singleTop" android:screenOrientation="portrait">
+      <intent-filter><action android:name="org.macwindow.SUITE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+    <receiver android:name=".Paper" android:label="@string/ed_title" android:exported="true">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/paper"/>
+    </receiver>
+    <activity android:name=".Retoc" android:exported="false" android:theme="@style/Finestra" android:excludeFromRecents="true" android:taskAffinity="org.retrosuite.retoc" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize"/>
+    <provider android:name=".Envia" android:authorities="org.retrosuite.envia" android:exported="false" android:grantUriPermissions="true"/>
+  </application>
+</manifest>

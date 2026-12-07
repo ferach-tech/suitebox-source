@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="chess">Escacs</string>
+  <string name="checkers">Dames</string>
+  <string name="games">Jocs</string>
+  <string name="your_turn">Et toca</string>
+  <string name="phone_passes">El telèfon passa</string>
+  <string name="pass">Passa</string>
+  <string name="draw">Taules</string>
+  <string name="you_win">Guanyes!</string>
+  <string name="phone_wins">Guanya el telèfon</string>
+  <string name="you_win_by">Guanyes per %d</string>
+  <string name="phone_wins_by">Guanya el telèfon per %d</string>
+  <string name="check">Escac!</string>
+  <string name="checkmate">Escac i mat</string>
+  <string name="checkmate_win">Escac i mat: guanyes!</string>
+  <string name="help_chess">Toca una peça i la casella.</string>
+  <string name="help_checkers">Toca una peça i on acaba. Capturar és obligatori.</string>
+  <string name="help_go">Captura les pedres mortes abans de passar. Dos passos seguits acaben la partida.</string>
+  <string name="kb_name">Teclat</string>
+  <string name="ga_title">Galeria</string>
+  <string name="ga_camera">Càmera</string>
+  <string name="ga_empty">Cap foto</string>
+  <string name="photo">Foto</string>
+  <string name="credits">Acreditacions</string>
+</resources>

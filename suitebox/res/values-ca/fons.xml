@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="wp_title">Fons de pantalla</string>
+  <string name="wp_set">Posa com a fons</string>
+  <string name="wp_done">Fons posat</string>
+  <string name="wp_fail">No s’ha pogut posar el fons</string>
+  <string name="wp_colors">Colors</string>
+</resources>

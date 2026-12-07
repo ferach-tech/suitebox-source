@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="pn_bright">Brillo</string>
+  <string name="pn_notif">Notificaciones</string>
+  <string name="pn_allow">Permitir las notificaciones</string>
+  <string name="pn_none">Sin notificaciones</string>
+  <string name="pn_clear">Borrar</string>
+  <string name="kb_theme">Tema del teclado</string>
+  <string name="ga_edit">Editar</string>
+  <string name="ga_noedit">No hay editor de fotos. Se abre la tienda…</string>
+  <string name="ga_perm">Permitir el acceso a las fotos</string>
+  <string name="kb_layout">Disposición del teclado</string>
+  <string name="kb_regular">Regular</string>
+  <string name="kb_ortho">Ortolineal</string>
+  <string name="pn_data">Datos móviles</string>
+  <string name="pn_airplane">Modo avión</string>
+  <string name="pn_location">Ubicación</string>
+  <string name="pn_hotspot">Punto de acceso</string>
+  <string name="pn_dnd">No molestar</string>
+  <string name="pn_saver">Ahorro de batería</string>
+  <string name="pn_torch">Linterna</string>
+  <string name="pn_rotate">Giro automático</string>
+  <string name="pn_volume">Volumen</string>
+  <string name="pn_all">Todos los ajustes</string>
+</resources>

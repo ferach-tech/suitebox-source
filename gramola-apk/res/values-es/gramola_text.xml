@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="g_talk">Podcasts hablados</string>
+  <string name="g_music">Podcasts de música</string>
+  <string name="g_pick">Elige un audio de la lista</string>
+  <string name="g_loading">Cargando…</string>
+  <string name="g_add_to">Añadir a playlist (%d)</string>
+  <string name="g_new_list">Nueva playlist</string>
+  <string name="g_delete">Eliminar</string>
+  <string name="g_empty_list">Vacía: mantén pulsado un audio para añadirlo</string>
+  <string name="g_no_lists">No hay ninguna playlist</string>
+  <string name="g_name">Nombre</string>
+  <string name="g_create">Crear</string>
+  <string name="g_add_to_title">Añadir a</string>
+  <string name="g_added">Añadido a %s</string>
+  <string name="g_no_audio">Este RSS no tiene ningún episodio con audio</string>
+  <string name="g_cannot_read">No se ha podido leer: %s</string>
+  <string name="g_latest">Novedades</string>
+  <string name="g_followed">seguidos</string>
+  <string name="g_silent">Podcasts que no responden: %d</string>
+  <string name="g_to_talk">Pasar a hablados</string>
+  <string name="g_to_music">Pasar a música</string>
+  <string name="g_add">Añadir</string>
+  <string name="g_rss_address">Dirección del RSS</string>
+  <string name="g_https">Debe empezar por https://</string>
+  <string name="g_audio">Audio</string>
+  <string name="g_playback">Reproducción</string>
+  <string name="g_cannot_play">No se puede reproducir</string>
+  <string name="g_stop">Detener</string>
+  <string name="g_close">Cerrar</string>
+  <string name="g_l1">Mañanas lentas</string>
+  <string name="g_l2">Carretera</string>
+  <string name="g_l3">Para trabajar</string>
+  <string name="g_l4">Lluvia y café</string>
+  <string name="g_l5">Noche de verano</string>
+  <string name="g_l6">Domingo</string>
+</resources>

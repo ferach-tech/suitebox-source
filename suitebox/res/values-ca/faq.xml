@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="faq">
+    <item>Què és Suitebox?</item>
+    <item>Un conjunt d’eines petites en finestres en blanc i negre, a l’estil de les computadores retro.</item>
+    <item>Com em moc?</item>
+    <item>Toca un element de la llista. A qualsevol finestra, toca el nom per saltar a una altra. La × tanca la finestra; la fletxa del costat la minimitza (fins a 4).</item>
+    <item>Notes</item>
+    <item>Un editor de text senzill: Nou, Obre i Desa. Les notes es queden dins de Suitebox.</item>
+    <item>Documents</item>
+    <item>Les carpetes amb les notes, dibuixos, fotos i vídeos. Mantén premut un element per seleccionar-lo, canviar-ne el nom o treure’l. El que es treu va a la Paperera.</item>
+    <item>Càmera i Galeria</item>
+    <item>Una càmera de pocs píxels: 1 bit, 8 bit o punts. Les fotos i els vídeos curts sense so es queden dins de Suitebox i surten a la Galeria. Toca la imatge per fer zoom.</item>
+    <item>Calendari i Cites</item>
+    <item>Les cites s’escriuen a mà, amb avisos 1, 2 o 3 hores abans. No es fa servir cap calendari ni compte del telèfon.</item>
+    <item>Gramola</item>
+    <item>Un reproductor de podcasts per RSS, en dues llistes (parlats i música), amb playlists pròpies.</item>
+    <item>Teletip</item>
+    <item>Un lector de feeds. + afegeix un feed per l’adreça. La N marca el que no has llegit. Mantén premut un feed per treure’l.</item>
+    <item>Jocs</item>
+    <item>Serp, Mines, Sudoku, Fusta, escacs, dames i go.</item>
+    <item>Opcions</item>
+    <item>A baix de la llista principal: idioma, llista o icones, i fons de pantalla.</item>
+    <item>Permisos i les teves dades</item>
+    <item>Càmera: només per a la càmera. Notificacions: els avisos de les cites. Internet: feeds i podcasts. Suitebox no envia les teves dades enlloc.</item>
+  </string-array>
+  <string-array name="faq_claus">
+    <item>app, finestres, engegar</item>
+    <item>llista, tancar, minimitzar</item>
+    <item>text, desar, cercar</item>
+    <item>fitxers, carpetes, paperera</item>
+    <item>foto, vídeo, zoom</item>
+    <item>mes, agenda, avisos</item>
+    <item>àudio, música, podcast</item>
+    <item>feeds, notícies, rss</item>
+    <item>jocs, escacs, sudoku</item>
+    <item>idioma, icones, fons</item>
+    <item>privacitat, accés, internet</item>
+  </string-array>
+</resources>

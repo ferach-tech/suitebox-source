@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="vw_view">Vista</string>
+  <string name="vw_list">Elenco</string>
+  <string name="vw_icons">Icone</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="sudoku">Sudoku</string>
+  <string name="su_left">Per omplir: %d</string>
+  <string name="help_sudoku">Toca casella i número. Repetir-lo l’esborra.</string>
+</resources>

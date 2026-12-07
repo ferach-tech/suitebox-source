@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="options">Opzioni</string>
+  <string name="back">Indietro</string>
+  <string name="language">Lingua</string>
+  <string name="phone_language">Lingua del telefono</string>
+  <string name="feeds">Feed</string>
+  <string name="all">Tutto</string>
+  <string name="loading">Caricamento… %d</string>
+  <string name="no_response">non risponde</string>
+  <string name="failed">Feed che non rispondono: %d</string>
+  <string name="no_articles">Nessun articolo.</string>
+  <string name="no_app">Nessuna app può aprirlo</string>
+  <string name="no_text">Nessun testo: aprilo sul web.</string>
+  <string name="add_feed">Aggiungi un feed</string>
+  <string name="add">Aggiungi</string>
+  <string name="https_only">L\'indirizzo deve iniziare con https://</string>
+  <string name="already">Già presente</string>
+  <string name="testing">Verifica del feed…</string>
+  <string name="cannot_read">Impossibile leggere: %s</string>
+  <string name="remove_feed">Rimuovi il feed</string>
+  <string name="remove">Rimuovi</string>
+  <string name="load_error">Impossibile leggere i feed</string>
+  <string name="save_error">Impossibile salvare</string>
+  <string name="snake">Serpente</string>
+  <string name="mines">Mine</string>
+  <string name="robots">Robot</string>
+  <string name="wood">Legno</string>
+  <string name="best">record %d</string>
+  <string name="score">Punti %d</string>
+  <string name="game_over">Partita finita.</string>
+  <string name="mines_left">Mine: %d</string>
+  <string name="won">Hai vinto!</string>
+  <string name="level">Livello %d</string>
+  <string name="pieces">Pezzi: %1$d / %2$d</string>
+  <string name="all_fit">Hai incastrato tutti e 12!</string>
+  <string name="help_snake">Scorri il dito per girare.</string>
+  <string name="help_mines">Tocca per aprire; tieni premuto per segnare.</string>
+  <string name="help_robots">Tocca dove vuoi andare, o su di te per aspettare. Fai scontrare i robot.</string>
+  <string name="help_wood">Trascina sulla tavola.</string>
+  <string name="jump">Salto a caso</string>
+  <string name="turn">Ruota</string>
+  <string name="flip">Capovolgi</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="sr_search">Zoeken</string>
+  <string name="sr_labels">Tekst bij pictogrammen</string>
+  <string name="sr_yes">Ja</string>
+  <string name="sr_no">Nee</string>
+  <string name="sr_theme">Pictogramthema</string>
+  <string name="sr_light">Licht</string>
+  <string name="sr_dark">Donker</string>
+  <string name="sr_add">Toevoegen aan bureaublad</string>
+  <string name="sr_full">Deze ruimte is vol</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="faq">
+    <item>Che cos’è Suitebox?</item>
+    <item>Piccoli strumenti in finestre in bianco e nero, nello stile dei computer d’epoca.</item>
+    <item>Come mi muovo?</item>
+    <item>Tocca una voce dell’elenco. In ogni finestra tocca il titolo per passare a un’altra. × chiude la finestra; la freccia accanto la riduce (fino a 4).</item>
+    <item>Note</item>
+    <item>Un semplice editor di testo: Nuovo, Apri e Salva. Le note restano dentro Suitebox.</item>
+    <item>Documenti</item>
+    <item>Le cartelle con note, disegni, foto e video. Tieni premuta una voce per selezionarla, rinominarla o rimuoverla. Ciò che rimuovi va nel cestino.</item>
+    <item>Fotocamera e galleria</item>
+    <item>Una fotocamera di pochi pixel: 1 bit, 8 bit o punti. Foto e brevi video senza audio restano in Suitebox e compaiono nella galleria. Tocca l’immagine per ingrandire.</item>
+    <item>Calendario e appuntamenti</item>
+    <item>Gli appuntamenti si scrivono a mano, con promemoria 1, 2 o 3 ore prima. Non si usa alcun calendario o account del telefono.</item>
+    <item>Gramola</item>
+    <item>Un lettore di podcast via RSS, in due elenchi (parlati e musicali), con playlist tue.</item>
+    <item>Teletip</item>
+    <item>Un lettore di feed. + aggiunge un feed dall’indirizzo. N segna i non letti. Tieni premuto un feed per rimuoverlo.</item>
+    <item>Giochi</item>
+    <item>Serpente, Mine, Sudoku, un puzzle di legno, scacchi, dama e go.</item>
+    <item>Opzioni</item>
+    <item>In fondo all’elenco principale: lingua, elenco o icone, e sfondi.</item>
+    <item>Permessi e dati</item>
+    <item>Fotocamera: solo per la fotocamera. Notifiche: promemoria. Internet: feed e podcast. Suitebox non invia i tuoi dati da nessuna parte.</item>
+  </string-array>
+  <string-array name="faq_claus">
+    <item>app, finestre</item>
+    <item>elenco, chiudere</item>
+    <item>testo, salvare</item>
+    <item>file, cartelle, cestino</item>
+    <item>foto, video</item>
+    <item>mese, promemoria</item>
+    <item>audio, podcast</item>
+    <item>feed, notizie, rss</item>
+    <item>giochi, scacchi</item>
+    <item>lingua, icone</item>
+    <item>privacy, internet</item>
+  </string-array>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- fons transparent: només la finestra, sense cercle blanc -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+  <background android:drawable="@android:color/transparent"/>
+  <foreground android:drawable="@drawable/icona_davant"/>
+</adaptive-icon>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="faq">
+    <item>¿Qué es Suitebox?</item>
+    <item>Un conjunto de herramientas pequeñas en ventanas en blanco y negro, al estilo de los ordenadores retro.</item>
+    <item>¿Cómo me muevo?</item>
+    <item>Toca un elemento de la lista. En cualquier ventana, toca el nombre para saltar a otra. La × cierra la ventana; la flecha de al lado la minimiza (hasta 4).</item>
+    <item>Notas</item>
+    <item>Un editor de texto sencillo: Nuevo, Abrir y Guardar. Las notas se quedan dentro de Suitebox.</item>
+    <item>Documentos</item>
+    <item>Las carpetas con las notas, dibujos, fotos y vídeos. Mantén pulsado un elemento para seleccionarlo, renombrarlo o quitarlo. Lo quitado va a la Papelera.</item>
+    <item>Cámara y Galería</item>
+    <item>Una cámara de pocos píxeles: 1 bit, 8 bit o puntos. Las fotos y los vídeos cortos sin sonido se quedan dentro de Suitebox y salen en la Galería. Toca la imagen para hacer zoom.</item>
+    <item>Calendario y Citas</item>
+    <item>Las citas se escriben a mano, con avisos 1, 2 o 3 horas antes. No se usa ningún calendario ni cuenta del teléfono.</item>
+    <item>Gramola</item>
+    <item>Un reproductor de podcasts por RSS, en dos listas (hablados y música), con playlists propias.</item>
+    <item>Teletipo</item>
+    <item>Un lector de feeds. + añade un feed por su dirección. La N marca lo no leído. Mantén pulsado un feed para quitarlo.</item>
+    <item>Juegos</item>
+    <item>Serpiente, Minas, Sudoku, Madera, ajedrez, damas y go.</item>
+    <item>Opciones</item>
+    <item>Al final de la lista principal: idioma, lista o iconos, y fondos de pantalla.</item>
+    <item>Permisos y tus datos</item>
+    <item>Cámara: solo para la cámara. Notificaciones: los avisos de las citas. Internet: feeds y podcasts. Suitebox no envía tus datos a ningún sitio.</item>
+  </string-array>
+  <string-array name="faq_claus">
+    <item>app, ventanas, empezar</item>
+    <item>lista, cerrar, minimizar</item>
+    <item>texto, guardar, buscar</item>
+    <item>archivos, carpetas, papelera</item>
+    <item>foto, vídeo, zoom</item>
+    <item>mes, agenda, avisos</item>
+    <item>audio, música, podcast</item>
+    <item>feeds, noticias, rss</item>
+    <item>juegos, ajedrez, sudoku</item>
+    <item>idioma, iconos, fondos</item>
+    <item>privacidad, acceso, internet</item>
+  </string-array>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="chess">Schaken</string>
+  <string name="checkers">Dammen</string>
+  <string name="games">Spellen</string>
+  <string name="your_turn">Jij bent aan zet</string>
+  <string name="phone_passes">De telefoon past</string>
+  <string name="pass">Pas</string>
+  <string name="draw">Remise</string>
+  <string name="you_win">Je wint!</string>
+  <string name="phone_wins">De telefoon wint</string>
+  <string name="you_win_by">Je wint met %d</string>
+  <string name="phone_wins_by">De telefoon wint met %d</string>
+  <string name="check">Schaak!</string>
+  <string name="checkmate">Schaakmat</string>
+  <string name="checkmate_win">Schaakmat: je wint!</string>
+  <string name="help_chess">Tik op een stuk en dan op een veld.</string>
+  <string name="help_checkers">Tik op een schijf en dan op het eindveld. Slaan is verplicht.</string>
+  <string name="help_go">Sla dode stenen voordat je past. Twee keer passen na elkaar beëindigt het spel.</string>
+  <string name="kb_name">Toetsenbord</string>
+  <string name="ga_title">Galerij</string>
+  <string name="ga_camera">Camera</string>
+  <string name="ga_empty">Geen foto’s</string>
+  <string name="photo">Foto</string>
+  <string name="credits">Dankbetuigingen</string>
+</resources>

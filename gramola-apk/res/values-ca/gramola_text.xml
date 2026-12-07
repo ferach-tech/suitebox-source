@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="g_talk">Podcasts parlats</string>
+  <string name="g_music">Podcasts música</string>
+  <string name="g_pick">Tria un àudio de la llista</string>
+  <string name="g_loading">Carregant…</string>
+  <string name="g_add_to">Afegeix a playlist (%d)</string>
+  <string name="g_new_list">Nova playlist</string>
+  <string name="g_delete">Eliminar</string>
+  <string name="g_empty_list">Buida: mantén premut un àudio per afegir-lo</string>
+  <string name="g_no_lists">No hi ha cap playlist</string>
+  <string name="g_name">Nom</string>
+  <string name="g_create">Crea</string>
+  <string name="g_add_to_title">Afegeix a</string>
+  <string name="g_added">Afegit a %s</string>
+  <string name="g_no_audio">Aquest RSS no té cap episodi amb àudio</string>
+  <string name="g_cannot_read">No s’ha pogut llegir: %s</string>
+  <string name="g_latest">Novetats</string>
+  <string name="g_followed">seguits</string>
+  <string name="g_silent">Podcasts que no responen: %d</string>
+  <string name="g_to_talk">Passa a Podcasts parlats</string>
+  <string name="g_to_music">Passa a Podcasts música</string>
+  <string name="g_add">Afegeix</string>
+  <string name="g_rss_address">Adreça del RSS</string>
+  <string name="g_https">Ha de començar per https://</string>
+  <string name="g_audio">Àudio</string>
+  <string name="g_playback">Reproducció</string>
+  <string name="g_cannot_play">No es pot reproduir</string>
+  <string name="g_stop">Atura</string>
+  <string name="g_close">Tanca</string>
+  <string name="g_l1">Matins lents</string>
+  <string name="g_l2">Carretera</string>
+  <string name="g_l3">Per treballar</string>
+  <string name="g_l4">Pluja i cafè</string>
+  <string name="g_l5">Nit d’estiu</string>
+  <string name="g_l6">Diumenge</string>
+</resources>

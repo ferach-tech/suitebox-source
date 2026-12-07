@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="sr_search">Cerca</string>
+  <string name="sr_labels">Text a les icones</string>
+  <string name="sr_yes">Sí</string>
+  <string name="sr_no">No</string>
+  <string name="sr_theme">Tema de les icones</string>
+  <string name="sr_light">Clar</string>
+  <string name="sr_dark">Fosc</string>
+  <string name="sr_add">Afegir a escriptori</string>
+  <string name="sr_full">Aquest espai és ple</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="ed_new">Nou</string>
+  <string name="ed_open">Obre</string>
+  <string name="ed_save">Desa</string>
+  <string name="ed_untitled">Sense nom</string>
+  <string name="ed_unsaved">Hi ha canvis sense desar.</string>
+  <string name="ed_discard">Descarta els canvis</string>
+  <string name="ed_saved">Desat</string>
+  <string name="ed_cannot_open">No es pot obrir: no és text o és massa gran.</string>
+  <string name="ed_cannot_save">No s’ha pogut desar</string>
+  <string name="ed_send">Envia</string>
+  <string name="ed_pin">Fixa</string>
+  <string name="ed_draw">Dibuix</string>
+  <string name="ed_camera">Càmera</string>
+  <string name="ed_calc">Calculadora</string>
+  <string name="ed_trash">Paperera</string>
+  <string name="ed_max">Màxim 4 apps</string>
+  <string name="ed_select">Selecciona</string>
+  <string name="ed_rename">Canvia el nom</string>
+  <string name="ed_keep">Aquesta carpeta no es pot esborrar.</string>
+  <string name="ed_norename">No es pot canviar el nom d’aquesta carpeta.</string>
+  <string name="ed_title">Notes</string>
+  <string name="ed_access">Per veure les carpetes del telèfon, Suitebox necessita accés a tots els fitxers.</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="faq">
+    <item>Was ist Suitebox?</item>
+    <item>Kleine Werkzeuge in schwarz-weißen Fenstern im Stil alter Computer.</item>
+    <item>Wie bewege ich mich?</item>
+    <item>Tippe auf einen Eintrag der Liste. In jedem Fenster führt ein Tipp auf den Titel zu einem anderen. × schließt das Fenster; der Pfeil daneben minimiert es (bis zu 4).</item>
+    <item>Notizen</item>
+    <item>Ein einfacher Texteditor: Neu, Öffnen und Speichern. Die Notizen bleiben in Suitebox.</item>
+    <item>Dokumente</item>
+    <item>Die Ordner mit Notizen, Zeichnungen, Fotos und Videos. Lange drücken zum Auswählen, Umbenennen oder Entfernen. Entferntes landet im Papierkorb.</item>
+    <item>Kamera und Galerie</item>
+    <item>Eine Kamera mit wenigen Pixeln: 1 Bit, 8 Bit oder Punkte. Fotos und kurze Videos ohne Ton bleiben in Suitebox und erscheinen in der Galerie. Tippe aufs Bild zum Zoomen.</item>
+    <item>Kalender und Termine</item>
+    <item>Termine werden von Hand eingetragen, mit Erinnerungen 1, 2 oder 3 Stunden vorher. Kein Kalender oder Konto des Telefons wird genutzt.</item>
+    <item>Gramola</item>
+    <item>Ein Player für RSS-Podcasts in zwei Listen (Wort und Musik) mit eigenen Playlists.</item>
+    <item>Teletip</item>
+    <item>Ein Feedreader. + fügt einen Feed über seine Adresse hinzu. N markiert Ungelesenes. Lange auf einen Feed drücken entfernt ihn.</item>
+    <item>Spiele</item>
+    <item>Schlange, Minen, Sudoku, ein Holzpuzzle, Schach, Dame und Go.</item>
+    <item>Optionen</item>
+    <item>Unten in der Hauptliste: Sprache, Liste oder Symbole, und Hintergrundbilder.</item>
+    <item>Berechtigungen und Daten</item>
+    <item>Kamera: nur für die Kamera. Benachrichtigungen: Terminerinnerungen. Internet: Feeds und Podcasts. Suitebox sendet deine Daten nirgendwohin.</item>
+  </string-array>
+  <string-array name="faq_claus">
+    <item>App, Fenster</item>
+    <item>Liste, schließen</item>
+    <item>Text, speichern</item>
+    <item>Dateien, Ordner, Papierkorb</item>
+    <item>Foto, Video</item>
+    <item>Monat, Erinnerungen</item>
+    <item>Audio, Podcast</item>
+    <item>Feeds, Nachrichten, RSS</item>
+    <item>Spiele, Schach</item>
+    <item>Sprache, Symbole</item>
+    <item>Datenschutz, Internet</item>
+  </string-array>
+</resources>
