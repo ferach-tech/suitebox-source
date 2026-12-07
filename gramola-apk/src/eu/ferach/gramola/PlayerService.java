@@ -92,7 +92,7 @@ public class PlayerService extends Service {
         });
         player.setOnErrorListener((p, what, extra) -> { error = getString(R.string.g_cannot_play); ready = false; wantPlay = false; refresh(); return true; });
         try {
-            player.setDataSource(this, Uri.parse(now.url));
+            player.setDataSource(this, Uri.parse(Net.secure(now.url)));
             player.prepareAsync();
         } catch (Exception e) { error = getString(R.string.g_cannot_play); }
         refresh();

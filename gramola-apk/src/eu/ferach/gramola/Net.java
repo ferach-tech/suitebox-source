@@ -22,6 +22,7 @@ final class Net {
 
     static Feed fetch(String url) throws Exception {
         for (int hop = 0; hop < 6; hop++) {
+            url = secure(url);
             HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
             c.setConnectTimeout(15000);
             c.setReadTimeout(20000);
@@ -38,6 +39,9 @@ final class Net {
         }
         throw new IOException("too many redirects");
     }
+
+    /** Només https: les adreces http es demanen xifrades. */
+    static String secure(String s) { return s.startsWith("http://") ? "https://" + s.substring(7) : s; }
 
     static boolean web(String s) { return s.startsWith("http://") || s.startsWith("https://"); }
 

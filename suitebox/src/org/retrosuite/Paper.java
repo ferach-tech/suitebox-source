@@ -28,12 +28,17 @@ public class Paper extends AppWidgetProvider {
             return;
         }
         prefs(a).edit().putString("title", title).putString("text", text.length() > 20000 ? text.substring(0, 20000) : text).putString("file", file).apply();
-        PendingIntent done = PendingIntent.getBroadcast(a, 0, new Intent(a, Paper.class).setAction(PINNED),
+        PendingIntent done = PendingIntent.getBroadcast(a, 0, new Intent(a, Inside.class).setAction(PINNED),
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_MUTABLE);           // el sistema hi posa quina és
         m.requestPinAppWidget(new ComponentName(a, Paper.class), null, done);
     }
 
-    @Override public void onReceive(Context c, Intent i) {
+    /** Els avisos propis (fixat, tancar) van a un receptor tancat: cap altra app no els pot enviar. */
+    public static final class Inside extends android.content.BroadcastReceiver {
+        @Override public void onReceive(Context c, Intent i) { own(c, i); }
+    }
+
+    private static void own(Context c, Intent i) {
         String action = i.getAction();
         if (PINNED.equals(action)) {
             int id = i.getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, 0);
@@ -47,7 +52,11 @@ public class Paper extends AppWidgetProvider {
             int id = Integer.parseInt(i.getData().getSchemeSpecificPart());
             forget(c, id);
             draw(c, id);
-        } else if (Intent.ACTION_MY_PACKAGE_REPLACED.equals(action)) {          // en actualitzar l'app es tornen a dibuixar
+        }
+    }
+
+    @Override public void onReceive(Context c, Intent i) {
+        if (Intent.ACTION_MY_PACKAGE_REPLACED.equals(i.getAction())) {          // en actualitzar l'app es tornen a dibuixar
             AppWidgetManager m = c.getSystemService(AppWidgetManager.class);
             onUpdate(c, m, m.getAppWidgetIds(new ComponentName(c, Paper.class)));
         } else super.onReceive(c, i);
@@ -77,7 +86,7 @@ public class Paper extends AppWidgetProvider {
             v.setImageViewBitmap(R.id.paper_picture, b);
             Uri which = Uri.fromParts("paper", String.valueOf(id), null);
             v.setOnClickPendingIntent(R.id.paper_close, PendingIntent.getBroadcast(c, 0,
-                    new Intent(c, Paper.class).setAction(CLOSE).setData(which), PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE));
+                    new Intent(c, Inside.class).setAction(CLOSE).setData(which), PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE));
             // un toc la posa gran i dreta
             v.setOnClickPendingIntent(R.id.paper_picture, PendingIntent.getActivity(c, 0,
                     new Intent(c, Retoc.class).setData(which).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK), PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE));
