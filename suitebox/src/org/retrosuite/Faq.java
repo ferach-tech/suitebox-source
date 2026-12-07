@@ -34,6 +34,13 @@ public class Faq extends Activity {
             + "CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN "
             + "CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.";
 
+    private String about() {
+        String version = "";
+        try { version = " " + getPackageManager().getPackageInfo(getPackageName(), 0).versionName; }
+        catch (android.content.pm.PackageManager.NameNotFoundException e) { }
+        return "Suitebox" + version + "\n© 2026 Ferach\n\nbarresibits@gmail.com\n\ngithub.com/ferach-tech/suitebox-source";
+    }
+
     @Override protected void onResume() {
         super.onResume();
         if (!language.equals(Lang.chosen(this))) recreate();
@@ -55,11 +62,22 @@ public class Faq extends Activity {
         list.setPadding(dp(14), dp(6), dp(14), dp(14));
         String[] all = getResources().getStringArray(R.array.faq), keys = getResources().getStringArray(R.array.faq_claus);
         // les acreditacions: noms, llicències i adreces, iguals en tots els idiomes
-        all = java.util.Arrays.copyOf(all, all.length + 2);
+        all = java.util.Arrays.copyOf(all, all.length + 4);
+        all[1] = all[1] + "\n\n" + getString(R.string.about_text);       // «Què és Suitebox?»
+        all[all.length - 4] = "Contact";
+        all[all.length - 3] = about();
         all[all.length - 2] = getString(R.string.credits);
         all[all.length - 1] = CREDITS;
-        keys = java.util.Arrays.copyOf(keys, keys.length + 1);
+        keys = java.util.Arrays.copyOf(keys, keys.length + 2);
+        keys[keys.length - 2] = "Suitebox, Ferach";
         keys[keys.length - 1] = "MIT, OFL, GitHub";
+        // després de «Què és Suitebox?», qui l'ha fet
+        List<String> qa = new ArrayList<>(java.util.Arrays.asList(all)), k2 = new ArrayList<>(java.util.Arrays.asList(keys));
+        qa.add(2, getString(R.string.creator_q));
+        qa.add(3, getString(R.string.creator_a));
+        k2.add(1, "Ferach");
+        all = qa.toArray(new String[0]);
+        keys = k2.toArray(new String[0]);
         List<LinearLayout> topics = new ArrayList<>();
         List<String> words = new ArrayList<>();
         for (int i = 0; i + 1 < all.length; i += 2) {
@@ -125,7 +143,7 @@ public class Faq extends Activity {
         body.setOrientation(LinearLayout.VERTICAL);
         body.addView(search);
         body.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1));
-        LinearLayout window = Mac.window(this, "FAQ", () -> Mac.home(this), body);
+        LinearLayout window = Mac.window(this, "About", () -> Mac.home(this), body);
         Mac.suite(window, this);
         body.setLayoutParams(new LinearLayout.LayoutParams(-1, 0, 1));
         window.setClickable(true);

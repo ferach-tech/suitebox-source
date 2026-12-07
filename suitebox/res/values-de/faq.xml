@@ -37,4 +37,7 @@
     <item>Sprache, Symbole</item>
     <item>Datenschutz, Internet</item>
   </string-array>
+  <string name="about_text">Suitebox soll so wenig wie möglich mit Android zu tun haben und so wenige Berechtigungen wie möglich verlangen; die Kamera dient nur der Foto-App.\n\nKeine Server dahinter: Verbunden wird nur mit den Feeds und Podcasts, die du hinzufügst. Updates kommen über Google Play. Keine Tracker.\n\nEntstanden aus Fairplay und Begeisterung für Vintage-Computer.\n\nDer Autor hat diese App als persönliches Projekt mit Unterstützung von KI entwickelt.</string>
+  <string name="creator_q">Wer steckt dahinter?</string>
+  <string name="creator_a">Ferach begeistert sich für Ambient-Musik, hat früher als Grafikdesigner gearbeitet und entwickelt hobbymäßig Spiele.\n\nEs war nie beabsichtigt, Urheberrechte oder Patente zu verletzen. Bei einer Beanstandung wird die App so schnell wie menschenmöglich aus Google Play entfernt.</string>
 </resources>

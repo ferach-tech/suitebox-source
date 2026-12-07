@@ -37,4 +37,7 @@
     <item>idioma, ícones</item>
     <item>privacidade, internet</item>
   </string-array>
+  <string name="about_text">O Suitebox foi pensado para interagir o mínimo possível com o Android e pedir o mínimo de permissões; a câmara é só para a app de fotos.\n\nSem servidores por trás: liga-se apenas aos feeds e podcasts que adicionar. As atualizações chegam pelo Google Play. Sem rastreadores.\n\nFeito com fair play e entusiasmo pela informática vintage.\n\nO autor fez esta app como um projeto pessoal, com o apoio da IA.</string>
+  <string name="creator_q">Quem é o autor?</string>
+  <string name="creator_a">Ferach é um entusiasta de música ambient, antigo designer gráfico e criador de jogos por passatempo.\n\nNunca houve intenção de infringir qualquer direito de autor ou patente. Em caso de reclamação, a app será retirada do Google Play tão depressa quanto for humanamente possível.</string>
 </resources>

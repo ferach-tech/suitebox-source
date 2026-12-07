@@ -95,16 +95,18 @@ public class Camera extends Activity {
         mark();
         body.addView(kinds);
         LinearLayout actions = new LinearLayout(this);
+        actions.setBaselineAligned(false);                   // si no, el ↻ desplaça i talla els altres botons
         TextView flip = button(actions, "↻", () -> { finishVideo(); front = !front; close(); open(); });
         flip.setPadding(0, 0, 0, 0);
+        flip.setSingleLine(false);                           // en una sola línia el text es desplaça i el dibuix surt fora
         LinearLayout.LayoutParams square = (LinearLayout.LayoutParams) flip.getLayoutParams();
-        square.width = square.height = dp(44);               // quadrat; Foto i Vídeo es reparteixen la resta
+        square.width = dp(42);                               // quadrat; Foto i Vídeo es reparteixen la resta
+        square.height = -1;                                  // l'alçada de la fila: alineat amb els altres
         square.weight = 0;
         button(actions, getString(R.string.photo), this::save);
         video = button(actions, "Rec", () -> { if (recorder == null) record(); else finishVideo(); });
         video.setText(rec());
         body.addView(actions);
-        flip.post(() -> { square.width = square.height = video.getHeight(); flip.setLayoutParams(square); });     // alineat amb els altres
         LinearLayout share = new LinearLayout(this);          // envien o fixen el que es veu; abans es desa
         button(share, getString(R.string.ed_send), this::send);
         button(share, getString(R.string.ed_pin), () -> {

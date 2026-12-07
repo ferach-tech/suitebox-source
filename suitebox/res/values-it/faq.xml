@@ -37,4 +37,7 @@
     <item>lingua, icone</item>
     <item>privacy, internet</item>
   </string-array>
+  <string name="about_text">Suitebox è pensata per interagire con Android il meno possibile e chiedere meno permessi possibile; la fotocamera serve solo all’app delle foto.\n\nNessun server dietro: si collega solo ai feed e ai podcast che aggiungi. Gli aggiornamenti arrivano da Google Play. Nessun tracker.\n\nNata dal fair play e dall’entusiasmo per l’informatica vintage.\n\nL’autore ha realizzato questa app come progetto personale, con l’aiuto dell’IA.</string>
+  <string name="creator_q">Chi è l’autore?</string>
+  <string name="creator_a">Ferach è appassionato di musica ambient, ex grafico e creatore di giochi per hobby.\n\nNon c’è mai stata l’intenzione di violare alcun diritto d’autore o brevetto. In caso di reclamo, l’app sarà rimossa da Google Play il prima umanamente possibile.</string>
 </resources>

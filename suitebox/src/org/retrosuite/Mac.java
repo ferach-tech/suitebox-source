@@ -209,7 +209,7 @@ final class Mac {
     }
 
     /** Opcions › Format: la llista com a icones. */
-    static boolean icons(Context c) { return c.getSharedPreferences("suite", Context.MODE_PRIVATE).getBoolean("icones", false); }
+    static boolean icons(Context c) { return c.getSharedPreferences("suite", Context.MODE_PRIVATE).getBoolean("icones", true); }
 
     /** Opcions › Text a les icones: la llista d'icones amb el nom a sota o sense. */
     static boolean labels(Context c) { return c.getSharedPreferences("suite", Context.MODE_PRIVATE).getBoolean("etiquetes", true); }

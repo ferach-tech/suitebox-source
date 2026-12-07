@@ -106,6 +106,30 @@ for code, text in MORE.items():
     FAQ[code] = [tuple(line.split("|")) for line in text.splitlines()]
     assert len(FAQ[code]) == len(FAQ["en"]) and all(len(t) == 3 for t in FAQ[code]), code
 
+# el text de «About»
+ABOUT = {
+    "en": "Suitebox is designed to interact with Android as little as possible and to ask for as few permissions as possible; the camera is only for the photo app.\\n\\nIt has no servers behind it: it only connects to the feeds and podcasts you add. Updates come from Google Play. No trackers.\\n\\nMade in the spirit of fair play and enthusiasm for vintage computing.\\n\\nThe author made this app as a personal project, with the help of AI.",
+    "ca": "Suitebox està pensada per interactuar amb Android el mínim possible i demanar tan pocs permisos com es pugui; la càmera és només per a l’app de fotos.\\n\\nNo enllaça amb cap servidor propi ni de tercers: només es connecta als feeds i podcasts que hi afegeixes. Les actualitzacions arriben per Google Play. Sense rastrejadors.\\n\\nFeta des del joc net i l’entusiasme per la informàtica vintage.\\n\\nL’autor ha fet aquesta app com un projecte personal, amb el suport de la IA.",
+    "es": "Suitebox está pensada para interactuar con Android lo mínimo posible y pedir tan pocos permisos como se pueda; la cámara es solo para la app de fotos.\\n\\nNo enlaza con ningún servidor propio ni de terceros: solo se conecta a los feeds y podcasts que añades. Las actualizaciones llegan por Google Play. Sin rastreadores.\\n\\nHecha desde el juego limpio y el entusiasmo por la informática vintage.\\n\\nEl autor ha hecho esta app como un proyecto personal, apoyándose en la IA.",
+    "de": "Suitebox soll so wenig wie möglich mit Android zu tun haben und so wenige Berechtigungen wie möglich verlangen; die Kamera dient nur der Foto-App.\\n\\nKeine Server dahinter: Verbunden wird nur mit den Feeds und Podcasts, die du hinzufügst. Updates kommen über Google Play. Keine Tracker.\\n\\nEntstanden aus Fairplay und Begeisterung für Vintage-Computer.\\n\\nDer Autor hat diese App als persönliches Projekt mit Unterstützung von KI entwickelt.",
+    "fr": "Suitebox est pensée pour interagir le moins possible avec Android et demander le moins d’autorisations possible ; l’appareil photo ne sert qu’à l’appli photo.\\n\\nAucun serveur derrière : elle ne se connecte qu’aux flux et podcasts que vous ajoutez. Les mises à jour viennent de Google Play. Aucun traqueur.\\n\\nCréée dans un esprit de fair-play et d’enthousiasme pour l’informatique vintage.\\n\\nL’auteur a réalisé cette appli comme un projet personnel, avec l’aide de l’IA.",
+    "it": "Suitebox è pensata per interagire con Android il meno possibile e chiedere meno permessi possibile; la fotocamera serve solo all’app delle foto.\\n\\nNessun server dietro: si collega solo ai feed e ai podcast che aggiungi. Gli aggiornamenti arrivano da Google Play. Nessun tracker.\\n\\nNata dal fair play e dall’entusiasmo per l’informatica vintage.\\n\\nL’autore ha realizzato questa app come progetto personale, con l’aiuto dell’IA.",
+    "nl": "Suitebox is gemaakt om zo min mogelijk met Android te doen en zo min mogelijk rechten te vragen; de camera is alleen voor de foto-app.\\n\\nGeen servers erachter: er is alleen verbinding met de feeds en podcasts die je toevoegt. Updates komen via Google Play. Geen trackers.\\n\\nGemaakt vanuit fair play en enthousiasme voor vintage computers.\\n\\nDe maker heeft deze app als persoonlijk project gemaakt, met hulp van AI.",
+    "pt": "O Suitebox foi pensado para interagir o mínimo possível com o Android e pedir o mínimo de permissões; a câmara é só para a app de fotos.\\n\\nSem servidores por trás: liga-se apenas aos feeds e podcasts que adicionar. As atualizações chegam pelo Google Play. Sem rastreadores.\\n\\nFeito com fair play e entusiasmo pela informática vintage.\\n\\nO autor fez esta app como um projeto pessoal, com o apoio da IA.",
+}
+
+# qui l'ha fet: (pregunta, resposta)
+CREATOR = {
+    "en": ("Who is the creator?", "Ferach is an ambient music enthusiast, a former graphic designer and a hobbyist game maker.\\n\\nThere has never been any intention to infringe any copyright or patent. In case of a claim, the app will be removed from Google Play as soon as humanly possible."),
+    "ca": ("Qui n’és l’autor?", "Ferach és un entusiasta de la música ambient, exprofessional del disseny gràfic i creador de jocs per afició.\\n\\nEn cap moment s’ha volgut infringir cap dret d’autor ni patent. En cas de reclamació, l’app es traurà de Google Play tan aviat com sigui humanament possible."),
+    "es": ("¿Quién es el autor?", "Ferach es un entusiasta de la música ambient, antiguo profesional del diseño gráfico y creador de juegos por afición.\\n\\nEn ningún momento se ha querido infringir ningún derecho de autor ni patente. En caso de reclamación, la app se retirará de Google Play tan pronto como sea humanamente posible."),
+    "de": ("Wer steckt dahinter?", "Ferach begeistert sich für Ambient-Musik, hat früher als Grafikdesigner gearbeitet und entwickelt hobbymäßig Spiele.\\n\\nEs war nie beabsichtigt, Urheberrechte oder Patente zu verletzen. Bei einer Beanstandung wird die App so schnell wie menschenmöglich aus Google Play entfernt."),
+    "fr": ("Qui est l’auteur ?", "Ferach est passionné de musique ambient, ancien graphiste et créateur de jeux amateur.\\n\\nIl n’y a jamais eu d’intention d’enfreindre un droit d’auteur ou un brevet. En cas de réclamation, l’appli sera retirée de Google Play aussi vite qu’il est humainement possible."),
+    "it": ("Chi è l’autore?", "Ferach è appassionato di musica ambient, ex grafico e creatore di giochi per hobby.\\n\\nNon c’è mai stata l’intenzione di violare alcun diritto d’autore o brevetto. In caso di reclamo, l’app sarà rimossa da Google Play il prima umanamente possibile."),
+    "nl": ("Wie is de maker?", "Ferach is een liefhebber van ambientmuziek, voormalig grafisch ontwerper en hobbymatig spellenmaker.\\n\\nEr is nooit de bedoeling geweest auteursrechten of octrooien te schenden. Bij een klacht wordt de app zo snel als menselijk mogelijk uit Google Play verwijderd."),
+    "pt": ("Quem é o autor?", "Ferach é um entusiasta de música ambient, antigo designer gráfico e criador de jogos por passatempo.\\n\\nNunca houve intenção de infringir qualquer direito de autor ou patente. Em caso de reclamação, a app será retirada do Google Play tão depressa quanto for humanamente possível."),
+}
+
 def esc(s): return s.replace("&", "&amp;").replace("<", "&lt;").replace("'", "\\'")
 
 res = Path(__file__).resolve().parent.parent / "res"
@@ -113,6 +137,6 @@ for old in res.glob("values*/faq.xml"): old.unlink()
 for code, topics in FAQ.items():
     items = "".join(f"    <item>{esc(q)}</item>\n    <item>{esc(a)}</item>\n" for q, a, _ in topics)
     keys = "".join(f"    <item>{esc(k)}</item>\n" for _, _, k in topics)
-    body = f'<?xml version="1.0" encoding="utf-8"?>\n<resources>\n  <string-array name="faq">\n{items}  </string-array>\n  <string-array name="faq_claus">\n{keys}  </string-array>\n</resources>\n'
+    body = f'<?xml version="1.0" encoding="utf-8"?>\n<resources>\n  <string-array name="faq">\n{items}  </string-array>\n  <string-array name="faq_claus">\n{keys}  </string-array>\n  <string name="about_text">{esc(ABOUT[code])}</string>\n  <string name="creator_q">{esc(CREATOR[code][0])}</string>\n  <string name="creator_a">{esc(CREATOR[code][1])}</string>\n</resources>\n'
     for folder in [f"values-{code}"] + (["values"] if code == "en" else []):
         (res / folder / "faq.xml").write_text(body)

@@ -37,4 +37,7 @@
     <item>taal, pictogrammen</item>
     <item>privacy, internet</item>
   </string-array>
+  <string name="about_text">Suitebox is gemaakt om zo min mogelijk met Android te doen en zo min mogelijk rechten te vragen; de camera is alleen voor de foto-app.\n\nGeen servers erachter: er is alleen verbinding met de feeds en podcasts die je toevoegt. Updates komen via Google Play. Geen trackers.\n\nGemaakt vanuit fair play en enthousiasme voor vintage computers.\n\nDe maker heeft deze app als persoonlijk project gemaakt, met hulp van AI.</string>
+  <string name="creator_q">Wie is de maker?</string>
+  <string name="creator_a">Ferach is een liefhebber van ambientmuziek, voormalig grafisch ontwerper en hobbymatig spellenmaker.\n\nEr is nooit de bedoeling geweest auteursrechten of octrooien te schenden. Bij een klacht wordt de app zo snel als menselijk mogelijk uit Google Play verwijderd.</string>
 </resources>
